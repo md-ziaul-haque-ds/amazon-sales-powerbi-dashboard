@@ -84,6 +84,7 @@ Power BI Desktop, and a Python (Jupyter) notebook for data cleaning and explorat
 | `Amazon_Sales_Analysis.ipynb` | Python notebook for data cleaning and exploration |
 | `Dashboard Screenshots/` | Images of every dashboard page |
 | `PPT files/` | Project presentation ([PDF](PPT%20files/Amazon_Sales_Dashboard_Presentation.pdf) and PPTX) |
+| `Amazon_Sales_Dashboard_Documentation.pdf` | Full project documentation (design, data preparation, findings) |
 
 The dataset is not included in this repository.
 
